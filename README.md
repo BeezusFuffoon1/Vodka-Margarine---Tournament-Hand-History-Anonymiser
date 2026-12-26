@@ -12,6 +12,7 @@ A lightweight, standalone desktop utility for scrubbing personal and identifiabl
 <img width="902" height="867" alt="Vodka Margarine - Preview 1" src="https://github.com/user-attachments/assets/be98838c-5338-420f-8cf5-b35284465eeb" />
 <img width="902" height="867" alt="Vodka Margarine - Preview 2" src="https://github.com/user-attachments/assets/e10911e4-77c8-4ef9-b0dd-55b5db766c42" />
 <img width="902" height="867" alt="Vodka Margarine - Preview 3" src="https://github.com/user-attachments/assets/fbe0fc9d-ef0e-496e-baf1-2cc4a6e1d9a5" />
+
 ## Quick-Start Mini Tutorial
 
 ### 1. Launch the App
