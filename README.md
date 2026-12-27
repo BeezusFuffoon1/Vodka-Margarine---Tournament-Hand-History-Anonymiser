@@ -9,9 +9,12 @@ A lightweight, standalone desktop utility for scrubbing personal and identifiabl
 * **fpdb-friendly output:** Preserves valid PokerStars hand history structure, chip counts, and relative timestamps so scrubbed transcripts remain clean and compatible for testing, replaying, and database imports.
 
 ---
-<img width="902" height="867" alt="Vodka Margarine - Preview 1" src="https://github.com/user-attachments/assets/be98838c-5338-420f-8cf5-b35284465eeb" />
-<img width="902" height="867" alt="Vodka Margarine - Preview 2" src="https://github.com/user-attachments/assets/e10911e4-77c8-4ef9-b0dd-55b5db766c42" />
-<img width="902" height="867" alt="Vodka Margarine - Preview 3" src="https://github.com/user-attachments/assets/fbe0fc9d-ef0e-496e-baf1-2cc4a6e1d9a5" />
+
+<img width="902" height="867" alt="Vodka Margarine - Preview 1" src="https://github.com/user-attachments/assets/71882c57-0e43-400e-bf4f-238dbcfd1005" />
+
+<img width="902" height="867" alt="Vodka Margarine - Preview 2" src="https://github.com/user-attachments/assets/a6f1ffda-9e80-44dd-a316-cb338ad6a132" />
+
+<img width="902" height="867" alt="Vodka Margarine - Preview 3" src="https://github.com/user-attachments/assets/a5603449-76ea-47cb-8f51-eef444a36b89" />
 
 ## Quick-Start Mini Tutorial
 
