@@ -1,12 +1,12 @@
 # Vodka Margarine — PokerStars Tournament Hand History Anonymiser
 *Created by **Beezus Fuffoon***
 
-A lightweight, standalone desktop utility for scrubbing personal and identifiable details from PokerStars tournament `.txt` hand histories before sharing them for coaching, bug reports, study groups, or forum reviews.
+A lightweight, standalone desktop utility - although primarily to function alongside or within [fpdb-3 poker tracker](https://github.com/jejellyroll-fr/fpdb-3) - for scrubbing personal and identifiable details from PokerStars tournament `.txt` hand histories before sharing them for coaching, bug reports, study groups, or forum reviews.
 
+* **fpdb-friendly output:** Preserves valid PokerStars hand history structure, chip counts, and relative timestamps so scrubbed transcripts remain clean and compatible for testing, replaying, and database imports.
 * **Zero external dependencies:** Built purely with Python's standard library (`tkinter`).
 * **Single-file app:** Runs standalone out of the box—no installation or extra asset folders required.
 * **Non-destructive:** Never overwrites original hand histories and includes built-in timestamped backups.
-* **fpdb-friendly output:** Preserves valid PokerStars hand history structure, chip counts, and relative timestamps so scrubbed transcripts remain clean and compatible for testing, replaying, and database imports.
 
 ---
 
